@@ -1,5 +1,6 @@
 ## Reference
 
+* [`:help syntax`](https://vimhelp.org/syntax.txt.html)
 * [The xterm palette](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg)
 
 ## Templating tools
