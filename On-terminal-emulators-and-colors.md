@@ -24,14 +24,14 @@
 
 # `&t_Co == 8`
 
-- Default value for `XXX` $TERM. (WIP)
+- Default value for `xterm`, `xterm-color`, `ansi`, `dtterm`, `nsterm`, `rxvt`, `linux` $TERM. (WIP)
 - When using color names for `ctermbg`, only the "dark" variant is used: `ctermbg=red` and `ctermbg=darkred` both work like `ctermbg=darkred`.
 - When using color indices for `ctermbg`, the color index is used as expected.
-- Color indices above 15 are honored within the constraints of the terminal emulator: `ctermfg=211` *may* work if the terminal emulator supports 256 colors.
+- Color indices above 15 are honored within the constraints of the terminal emulator: `ctermfg=211` *may* work if the terminal emulator supports 256 colors. It makes more sense to target 8c explicitly than mix indices and hope for the best.
 
 # `&t_Co == 16`
 
-- Default value for `XXX` $TERM. (WIP)
+- Default value for `xterm-16color` $TERM. (WIP)
 
 # `&t_Co == 88`
 
@@ -39,4 +39,7 @@
 
 # `&t_Co == 256`
 
-- Default value for `XXX` $TERM. (WIP)
+- Default value for `xterm-256color` $TERM. (WIP)
+- Color indices 0-15 are generally user-customisable so they should be avoided.
+- Color indices 16-255 are generally safe. It is possible for the user to change them but it is a lot more involved than for indices 0-15 so users are assumed to know about their situation and asked to adjust their expectations accordingly.
+- X11/CSS Color names can be used for `ctermbg` and `ctermfg` but conversion to the 8bit color space is lossy (by definition) and poorly done by Vim anyway so color names must be avoided.
