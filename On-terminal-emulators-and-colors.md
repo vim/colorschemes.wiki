@@ -5,21 +5,38 @@
 ## Typography
 
 - Typographic attributes are defined with `term=` for `&t_Co == 0` and `cterm=` for `&t_Co >= 2`.
-- `bold`, `reverse` and `underline` are widely supported `[c]term` values so they can be used relatively safely.
-- `undercurl` and `strikethrough` are not widely supported `[c]term` values so they shouldn't be an important part of the colorscheme.
-- `italic` is theoretically widely supported but Vim is currently incapable of detecting it properly in a cross-platform way.
+- `bold`, `reverse` and `underline` are widely supported so they can be used relatively safely.
+- `undercurl` and `strikethrough` are not widely supported so they shouldn't be a structural part of the colorscheme.
+- `italic` is theoretically widely supported but Vim can't currently detect its support in a cross-platform way so it must be used with caution.
 
 # `&t_Co == 0`
 
+- Default value for `XXX` $TERM. (WIP)
 - `cterm`, `ctermbg`, and `ctermfg` are ignored.
 - Can only use typographic features (see above).
 
 # `&t_Co == 2`
 
+- Default value for `XXX` $TERM. (WIP)
+- When using color names, `red`/`darkred` and `blue`/`darkblue` are inverted, as well as `yellow`/`darkyellow` and `cyan`/`darkcyan`: `ctermbg=darkred` gives you a `darkblue` background and so on.
+- When using color indices, colors are in the standard "xterm" order.
+- Otherwise similar to `&t_Co == 8`.
+
 # `&t_Co == 8`
+
+- Default value for `XXX` $TERM. (WIP)
+- When using color names for `ctermbg`, only the "dark" variant is used: `ctermbg=red` and `ctermbg=darkred` both work like `ctermbg=darkred`.
+- When using color indices for `ctermbg`, the color index is used as expected.
+- Color indices above 15 are honored within the constraints of the terminal emulator: `ctermfg=211` *may* work if the terminal emulator supports 256 colors.
 
 # `&t_Co == 16`
 
+- Default value for `XXX` $TERM. (WIP)
+
 # `&t_Co == 88`
 
+- Default value for `XXX` $TERM. (WIP)
+
 # `&t_Co == 256`
+
+- Default value for `XXX` $TERM. (WIP)
