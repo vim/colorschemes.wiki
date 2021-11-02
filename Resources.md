@@ -20,6 +20,7 @@
 * [Adobe's fancy colorscheme generator](https://color.adobe.com/)
 * [The classic 'Color Scheme Designer', rebranded](http://paletton.com/)
 * [A very smart palette generator](http://vrl.cs.brown.edu/color)
+* [A convenient color conversion tool](https://www.farb-tabelle.de/en/rgb2hex.htm)
 
 ## Articles
 
