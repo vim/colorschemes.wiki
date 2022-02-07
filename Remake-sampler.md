@@ -1,5 +1,3 @@
-# Remake sampler
-
 Here you can find screenshots of the remakes side-by-side with the originals in various environments and various situations.
 
 ## blue
