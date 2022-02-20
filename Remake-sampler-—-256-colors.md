@@ -1,128 +1,130 @@
-## `colors/tools/sample_popupmenu.vim`
+## `colors/tools/sample_spell.vim`
 
 Features:
 
-- popup menu
+- Spell Cap
+- Spell Local
+- Spell Rare
+- Spell Bad
 
 ### blue
 #### Original
-<img width="1075" alt="original-popupmenu-256-1" src="https://user-images.githubusercontent.com/344335/154860638-fd18f24e-e8e0-408e-b6d1-79abdd2450f7.png">
+<img width="1075" alt="original-spell-256-1" src="https://user-images.githubusercontent.com/344335/154861652-84628520-ef54-4c60-a2e3-28f111efc976.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-1" src="https://user-images.githubusercontent.com/344335/154860796-fe8c8cac-8069-44ec-aad3-66eb3bf86562.png">
+<img width="1075" alt="v-spell-256-1" src="https://user-images.githubusercontent.com/344335/154861682-670da6cf-5667-4f2b-969e-efa9e232333f.png">
 
 ### darkblue
 #### Original
-<img width="1075" alt="original-popupmenu-256-2" src="https://user-images.githubusercontent.com/344335/154860644-4fff24ec-beeb-4849-adc8-c2d5b08a538d.png">
+<img width="1075" alt="original-spell-256-2" src="https://user-images.githubusercontent.com/344335/154861655-e618192b-8a84-4d3d-9cf4-dba0b76d9a09.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-2" src="https://user-images.githubusercontent.com/344335/154860801-aafc310f-6d41-49f9-bd70-a423450f8e1d.png">
+<img width="1075" alt="v-spell-256-2" src="https://user-images.githubusercontent.com/344335/154861684-021fc12e-bfc7-4deb-b0cf-66eb01d1e9e5.png">
 
 ### delek
 #### Original
-<img width="1075" alt="original-popupmenu-256-3" src="https://user-images.githubusercontent.com/344335/154860645-4f45406e-ea24-4c62-a28d-718f3b94aeb6.png">
+<img width="1075" alt="original-spell-256-3" src="https://user-images.githubusercontent.com/344335/154861657-4e27577b-3190-48a7-9af5-6927c3d85e4c.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-3" src="https://user-images.githubusercontent.com/344335/154860802-6afa25dc-55cf-457d-94c0-151cdeb88f2b.png">
+<img width="1075" alt="v-spell-256-3" src="https://user-images.githubusercontent.com/344335/154861685-47879c1a-c2dd-4ae6-a722-976058e859bf.png">
 
 ### desert
 #### Original
-<img width="1075" alt="original-popupmenu-256-4" src="https://user-images.githubusercontent.com/344335/154860646-45016f4d-6e9b-4e76-856c-2607e7e8a245.png">
+<img width="1075" alt="original-spell-256-4" src="https://user-images.githubusercontent.com/344335/154861658-8a673a23-4d64-4f9c-8a7b-e84d8dbc60e6.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-4" src="https://user-images.githubusercontent.com/344335/154860803-e5bd82d2-920e-4a51-af12-7ef8c06ec4ba.png">
+<img width="1075" alt="v-spell-256-4" src="https://user-images.githubusercontent.com/344335/154861686-f3c9c3a8-90c3-4a68-b0f3-f251234f334b.png">
 
 ### elflord
 #### Original
-<img width="1075" alt="original-popupmenu-256-5" src="https://user-images.githubusercontent.com/344335/154860647-5891db82-bf7b-4807-85e0-e677b7aa126a.png">
+<img width="1075" alt="original-spell-256-5" src="https://user-images.githubusercontent.com/344335/154861660-c48eea38-7bf8-4f74-b072-da48bef0df5e.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-5" src="https://user-images.githubusercontent.com/344335/154860805-f805c225-2e1b-4799-866e-c33f52952d25.png">
+<img width="1075" alt="v-spell-256-5" src="https://user-images.githubusercontent.com/344335/154861687-35e7cab7-cc88-4a0f-9f42-a896ad9f0092.png">
 
 ### evening
 #### Original
-<img width="1075" alt="original-popupmenu-256-6" src="https://user-images.githubusercontent.com/344335/154860648-8503f0c3-12ba-48e9-bf37-92cb6159a852.png">
+<img width="1075" alt="original-spell-256-6" src="https://user-images.githubusercontent.com/344335/154861661-3de2211c-3a72-44ec-95e6-a3f25ba803e0.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-6" src="https://user-images.githubusercontent.com/344335/154860808-1f168a72-ed7a-4e3a-9c33-d58bef87cabc.png">
+<img width="1075" alt="v-spell-256-6" src="https://user-images.githubusercontent.com/344335/154861689-dcc69d3b-67fb-4ad9-8a5a-1478b00838c5.png">
 
 ### industry
 #### Original
-<img width="1075" alt="original-popupmenu-256-7" src="https://user-images.githubusercontent.com/344335/154860649-16b334fe-7e08-4ce5-9539-567f437789bc.png">
+<img width="1075" alt="original-spell-256-7" src="https://user-images.githubusercontent.com/344335/154861662-7ffca135-2da9-4425-910c-7a79e24cf882.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-7" src="https://user-images.githubusercontent.com/344335/154860809-26616fc3-f7a4-43af-af91-d712e65382ff.png">
+<img width="1075" alt="v-spell-256-7" src="https://user-images.githubusercontent.com/344335/154861690-5f79b4be-3997-436e-8d8d-6d0132196aa0.png">
 
 ### koehler
 #### Original
-<img width="1075" alt="original-popupmenu-256-8" src="https://user-images.githubusercontent.com/344335/154860651-c990e019-a113-4bb7-8acf-e06f6ee33ff1.png">
+<img width="1075" alt="original-spell-256-8" src="https://user-images.githubusercontent.com/344335/154861663-c62bba17-c614-4fe7-b64c-3cf20591ad7b.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-8" src="https://user-images.githubusercontent.com/344335/154860811-67ab76ec-dd5c-4cf5-b702-b80cd1e270ce.png">
+<img width="1075" alt="v-spell-256-8" src="https://user-images.githubusercontent.com/344335/154861691-916f9727-e780-4b6e-a51c-3551d9565cd4.png">
 
 ### morning
 #### Original
-<img width="1075" alt="original-popupmenu-256-9" src="https://user-images.githubusercontent.com/344335/154860652-74569374-1784-4afd-92e8-8a8b83d55caf.png">
+<img width="1075" alt="original-spell-256-9" src="https://user-images.githubusercontent.com/344335/154861664-fae64b12-5de9-431a-bf02-9d5cfc8c89fc.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-9" src="https://user-images.githubusercontent.com/344335/154860812-ac6e8a5b-b984-4da0-afdd-1e7e32455425.png">
+<img width="1075" alt="v-spell-256-9" src="https://user-images.githubusercontent.com/344335/154861692-be12c4c1-663a-416b-b2cb-824e75ffe018.png">
 
 ### murphy
 #### Original
-<img width="1075" alt="original-popupmenu-256-10" src="https://user-images.githubusercontent.com/344335/154860653-d84a2a66-3eaa-4931-986e-0e6a39048abf.png">
+<img width="1075" alt="original-spell-256-10" src="https://user-images.githubusercontent.com/344335/154861665-8c87da71-6e9a-471c-bc56-2c80d4ac1b31.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-10" src="https://user-images.githubusercontent.com/344335/154860813-aaa8a9ff-51c9-40be-86d9-1b6751de33dd.png">
+<img width="1075" alt="v-spell-256-10" src="https://user-images.githubusercontent.com/344335/154861693-3873f1c0-4612-4fb8-a87e-07ff41164495.png">
 
 ### pablo
 #### Original
-<img width="1075" alt="original-popupmenu-256-11" src="https://user-images.githubusercontent.com/344335/154860654-70ef8495-ef20-4a3f-b8d0-3d0c3282416b.png">
+<img width="1075" alt="original-spell-256-11" src="https://user-images.githubusercontent.com/344335/154861666-2f50afa8-caf3-4b78-8924-0cfdb7774773.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-11" src="https://user-images.githubusercontent.com/344335/154860814-50251a80-9115-40a5-8e5d-cbdce38bda21.png">
+<img width="1075" alt="v-spell-256-11" src="https://user-images.githubusercontent.com/344335/154861694-8cd33f35-6aa2-4d70-90a4-163b2754d3a4.png">
 
 ### peachpuff
 #### Original
-<img width="1075" alt="original-popupmenu-256-12" src="https://user-images.githubusercontent.com/344335/154860655-498a2771-38b0-4aca-82f8-6000fd3fd9f7.png">
+<img width="1075" alt="original-spell-256-12" src="https://user-images.githubusercontent.com/344335/154861669-bda3fd46-50d5-4867-bbb6-d9d5fd162cd8.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-12" src="https://user-images.githubusercontent.com/344335/154860817-db39defa-6fe1-4adc-9986-5d39a39aaafa.png">
+<img width="1075" alt="v-spell-256-12" src="https://user-images.githubusercontent.com/344335/154861695-511179c2-ef29-46db-a58c-5d634e2b5d11.png">
 
 ### ron
 #### Original
-<img width="1075" alt="original-popupmenu-256-13" src="https://user-images.githubusercontent.com/344335/154860656-c61a3321-2ae8-4a43-8362-0e7e5d403c83.png">
+<img width="1075" alt="original-spell-256-13" src="https://user-images.githubusercontent.com/344335/154861671-b4db7609-57c8-45b9-beb3-dab4581bb4c5.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-13" src="https://user-images.githubusercontent.com/344335/154860819-db46e75e-f6b6-4bd7-a757-3d2e5013243f.png">
+<img width="1075" alt="v-spell-256-13" src="https://user-images.githubusercontent.com/344335/154861697-497814de-15ba-48a5-b528-2b3e91bbbdbc.png">
 
 ### shine
 #### Original
-<img width="1075" alt="original-popupmenu-256-14" src="https://user-images.githubusercontent.com/344335/154860657-9253b443-45ba-49b1-b3d4-031bae6dd55f.png">
+<img width="1075" alt="original-spell-256-14" src="https://user-images.githubusercontent.com/344335/154861672-eaa294b9-ca01-4864-8772-b162fafe9dd8.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-14" src="https://user-images.githubusercontent.com/344335/154860821-85a526eb-f119-42fc-8d8c-667b50d4f047.png">
+<img width="1075" alt="v-spell-256-14" src="https://user-images.githubusercontent.com/344335/154861698-90354e75-8531-4a63-a609-d301cf86407d.png">
 
 ### slate
 #### Original
-<img width="1075" alt="original-popupmenu-256-15" src="https://user-images.githubusercontent.com/344335/154860660-44130ee3-1920-4729-ac6a-0523ca307825.png">
+<img width="1075" alt="original-spell-256-15" src="https://user-images.githubusercontent.com/344335/154861673-83717eb4-0e18-4eb1-9339-445df24bb883.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-15" src="https://user-images.githubusercontent.com/344335/154860822-8aea9342-ffa2-47e4-b9e7-10cb77a9270e.png">
+<img width="1075" alt="v-spell-256-15" src="https://user-images.githubusercontent.com/344335/154861699-2209b29b-50dc-4edf-a92f-f8da6a122b96.png">
 
 ### torte
 #### Original
-<img width="1075" alt="original-popupmenu-256-16" src="https://user-images.githubusercontent.com/344335/154860661-ab3a38ea-837b-4729-8cb9-e80a40b983b3.png">
+<img width="1075" alt="original-spell-256-16" src="https://user-images.githubusercontent.com/344335/154861674-1e82b2e7-1373-4c14-8ef1-a1b7a7ee1390.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-16" src="https://user-images.githubusercontent.com/344335/154860823-8135aa6e-4632-4bc2-937b-d28b561bb92a.png">
+<img width="1075" alt="v-spell-256-16" src="https://user-images.githubusercontent.com/344335/154861700-b398e24a-99eb-481d-84c5-be4316f259dd.png">
 
 ### zellner
 #### Original
-<img width="1075" alt="original-popupmenu-256-17" src="https://user-images.githubusercontent.com/344335/154860662-bcb8e177-c2ed-4ae8-b543-5ad3fce8de77.png">
+<img width="1075" alt="original-spell-256-17" src="https://user-images.githubusercontent.com/344335/154861675-268ee2ee-52c4-412a-8e07-b9f98bff09cb.png">
 
 #### Remake
-<img width="1075" alt="v-popupmenu-256-17" src="https://user-images.githubusercontent.com/344335/154860824-45d284ec-d01b-4adb-a11b-c1e426a90c6b.png">
-
+<img width="1075" alt="v-spell-256-17" src="https://user-images.githubusercontent.com/344335/154861701-4ccd5c48-437f-4edb-b424-2d5235b1986e.png">
 
 ## `colors/tools/sample_diff.vim`
 
