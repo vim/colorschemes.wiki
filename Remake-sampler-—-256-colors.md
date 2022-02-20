@@ -1,3 +1,127 @@
+## `colors/tools/sample_diff.vim`
+
+Features:
+
+- side-by-side diff
+
+### blue
+#### Original
+<img width="1075" alt="original-diff-256-1" src="https://user-images.githubusercontent.com/344335/154849580-1ecfc0da-313d-40ee-b611-65ad998e1d2e.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-1" src="https://user-images.githubusercontent.com/344335/154849808-460f97db-3b18-4c30-93d0-87b08c7f924d.png">
+
+### darkblue
+#### Original
+<img width="1075" alt="original-diff-256-2" src="https://user-images.githubusercontent.com/344335/154849582-6bfe3976-7740-4c54-8657-6b509b5e845f.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-2" src="https://user-images.githubusercontent.com/344335/154849824-dcba989a-14ce-4112-bc56-eea21d4805d4.png">
+
+### delek
+#### Original
+<img width="1075" alt="original-diff-256-3" src="https://user-images.githubusercontent.com/344335/154849610-bc132410-5b82-4699-8203-6b2d00da06ad.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-3" src="https://user-images.githubusercontent.com/344335/154849862-b2fd67e9-5cb7-4546-b383-7f4422d8feec.png">
+
+### desert
+#### Original
+<img width="1075" alt="original-diff-256-4" src="https://user-images.githubusercontent.com/344335/154849622-f4ced943-cc88-495b-921c-d49e086c20c3.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-4" src="https://user-images.githubusercontent.com/344335/154849877-38d94177-53a8-4b89-9ce9-8ba0d59ad208.png">
+
+### elflord
+#### Original
+<img width="1075" alt="original-diff-256-5" src="https://user-images.githubusercontent.com/344335/154849637-4f03fc4d-f2f5-4044-9134-f31f2c3c9345.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-5" src="https://user-images.githubusercontent.com/344335/154849913-54309375-441f-4df8-bd37-aec168e9356b.png">
+
+### evening
+#### Original
+<img width="1075" alt="original-diff-256-6" src="https://user-images.githubusercontent.com/344335/154849647-60dba2bf-4a71-45f1-b469-c4ec3dd00e73.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-6" src="https://user-images.githubusercontent.com/344335/154849883-d2bc5715-ef7f-40bd-abf1-06c1f43fe9c1.png">
+
+### industry
+#### Original
+<img width="1075" alt="original-diff-256-7" src="https://user-images.githubusercontent.com/344335/154849667-dfc3c008-477c-41c6-b102-1455b4d95f98.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-7" src="https://user-images.githubusercontent.com/344335/154849919-75590d1f-3b28-4343-a672-89bf7baf551d.png">
+
+### koehler
+#### Original
+<img width="1075" alt="original-diff-256-8" src="https://user-images.githubusercontent.com/344335/154849678-42586f95-94df-48d0-a67e-a70f060d827a.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-8" src="https://user-images.githubusercontent.com/344335/154849925-751c57e4-9741-44e6-9420-3365f9ef375d.png">
+
+### morning
+#### Original
+<img width="1075" alt="original-diff-256-9" src="https://user-images.githubusercontent.com/344335/154849689-ca174e1d-ce3b-49f1-8be3-f6920faec7fd.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-9" src="https://user-images.githubusercontent.com/344335/154849937-c472a45f-6421-4f6d-98ee-6fcb7e0bed75.png">
+
+### murphy
+#### Original
+<img width="1075" alt="original-diff-256-10" src="https://user-images.githubusercontent.com/344335/154849696-9dec27a9-9dd0-4bc1-97a3-c202357a9325.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-10" src="https://user-images.githubusercontent.com/344335/154849959-6c7aa01c-bdc2-4777-9fc0-a1364a32d8b4.png">
+
+### pablo
+#### Original
+<img width="1075" alt="original-diff-256-11" src="https://user-images.githubusercontent.com/344335/154849706-109deb54-f37e-4b17-a181-5cb1acf94810.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-11" src="https://user-images.githubusercontent.com/344335/154849982-68ff1172-5fc2-4219-83b4-77ea2e90e262.png">
+
+### peachpuff
+#### Original
+<img width="1075" alt="original-diff-256-12" src="https://user-images.githubusercontent.com/344335/154849716-9ac18969-00d5-4cd9-b6de-07c0379d831c.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-12" src="https://user-images.githubusercontent.com/344335/154849995-8b913174-fcd4-40d5-8495-abc30fe9426a.png">
+
+### ron
+#### Original
+<img width="1075" alt="original-diff-256-13" src="https://user-images.githubusercontent.com/344335/154849728-c64d818b-9150-41a5-9085-450dc60d59f7.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-13" src="https://user-images.githubusercontent.com/344335/154850009-684a7602-9df4-4f81-bd62-63b401b53eec.png">
+
+### shine
+#### Original
+<img width="1075" alt="original-diff-256-14" src="https://user-images.githubusercontent.com/344335/154849743-11e84bf2-62a0-40a3-83b1-5fbb6ebe9ff3.png">
+
+#### Remake
+
+### slate
+#### Original
+<img width="1075" alt="original-diff-256-15" src="https://user-images.githubusercontent.com/344335/154849753-ae1ce5b8-ad2a-42be-b807-bdb20b114f7d.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-15" src="https://user-images.githubusercontent.com/344335/154850029-2c2cce05-4af1-4380-9752-32830781bc90.png">
+
+### torte
+#### Original
+<img width="1075" alt="original-diff-256-16" src="https://user-images.githubusercontent.com/344335/154849765-7ca9db78-9e88-4445-847f-11715138d248.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-16" src="https://user-images.githubusercontent.com/344335/154850038-f846d92e-598f-4747-bd59-a44fafeefdae.png">
+
+### zellner
+#### Original
+<img width="1075" alt="original-diff-256-17" src="https://user-images.githubusercontent.com/344335/154849771-04bf8697-8f28-4e3f-9337-8f44ab00b1d3.png">
+
+#### Remake
+<img width="1551" alt="v-diff-256-17" src="https://user-images.githubusercontent.com/344335/154850046-6b78836d-0422-40c9-87ac-66a637b6fa1d.png">
+
 ## `colors/tools/sample_windows.vim`
 
 Features:
