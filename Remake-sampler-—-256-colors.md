@@ -3,6 +3,7 @@
 Features:
 
 - side-by-side diff
+- `urr` is highlighted as `Error`
 
 ### blue
 #### Original
