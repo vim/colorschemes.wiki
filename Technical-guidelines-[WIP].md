@@ -22,32 +22,49 @@ For example, "true colors" is now relatively widely supported but a) it is not s
 
 For another example, `:help highlight-ctermul` is poorly supported across the board so exclusively relying on it for something as important as `Statement` or some similar highlight group doesn't seem like a good idea either.
 
-The features below are considered reliable:
+The features below are widely supported so they are considered *reliable*: 
 
 - `#RRGGBB` values for `guifg`, `guibg`, and `guisp` in a GUI context,
 - colors in the 16-255 range in a 256 colors context,
 - `underline` and `reverse` in any context,
+- more?
 
-The features below are considered unreliable:
+The features below can technically be expected to work in many contexts but no guarantee can be made about the end result so they are considered *unreliable*:
 
 - colors in the 0-15 range in any non-GUI context,
 - `bold` in any non-GUI context,
+- more?
 
-The features below are considered highly unreliable:
+Support for the features below is spotty at best so they are considered *highly unreliable*:
 
 - `italic`, `strikethrough`, `undercurl` in any context,
 - any value for `guisp` in a "true colors" context,
+- more?
 
 ## Handle degradation gracefully when a feature used by the colorscheme is not supported by the host environment
 
 If you decide to use one of the unreliable features listed in the previous section, make sure it doesn't affect the usability of the colorscheme when it is not available.
 
 ## Handle every built-in highlight group
-## Must pass test suite XXXX
+
+Every highlight group under `:help highlight-groups` is mandatory, with the exception of `:help hl-Menu`, `:help hl-ScrollBar`, and `:help hl-ToolTip`, which are considered optional.
+
+Two additional highlight groups not included in the list above should also be included: `:help hl-debugPC` and `:help hl-debugBreakpoint`.
+
+Both [Colortemplate](https://github.com/lifepillar/vim-colortemplate) and `colors/tools/check_colors.vim` will notify you if a group is missing.
+
+## Must be valid
+
+A valid colorscheme is a colorscheme that passes all tests in `colors/tools/check_colors.vim`.
 
 Additionally, a colorscheme should…
 
 ## Avoid depending solely on typographic attributes to provide meaning
+
+Yes, this is redundant, but it is important nonetheless. Some attributes are better supported than others but, in general, they are not reliable enough to rely on them.
+
+If the only way you found to distinct `Statement` from `Identifier` was to set it in `italic`, then think again.
+
 ## Avoid depending on external tool or setup
 ## Avoid exposing options to the user
 ## Avoid requiring any effort from the user
