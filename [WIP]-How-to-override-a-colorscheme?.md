@@ -1,18 +1,18 @@
 WIP WIP WIP WIP WIP
 
-## TLDR
+## TL;DR
 
-To override some of the colors of the existing colorscheme, for example `desert`, put the following into your `vimrc`:
+To override some of the colors of an existing colorscheme, for example `desert`, put the following into your `vimrc`:
 
 ```
 augroup desert_override
-    au!
+    autocmd!
     " I like green statements
-    au Colorscheme desert hi Statement guifg=#5FD75F ctermfg=green
+    autocmd ColorScheme desert hi Statement guifg=#5FD75F ctermfg=green
     " I like transparent background for terminals
-    au Colorscheme desert hi Normal ctermbg=NONE
+    autocmd ColorScheme desert hi Normal ctermbg=NONE
     " I like italic comments
-    au Colorscheme desert hi Comment cterm=italic gui=italic
+    autocmd ColorScheme desert hi Comment cterm=italic gui=italic
     " etc ...
 augroup END
 
@@ -62,17 +62,17 @@ As mentioned above, highlight groups can be applied to Vim's chrome or to syntax
 
 Vim provides a bunch of functions that can be used to identify highlight groups but they are a tad too low-level for everyday use. Here is a convenient higher-level wrapper:
 
-    :command! Inspect echo map(synstack(line('.'), col('.')), 'synIDattr(v:val, "name")')
+    command! Inspect echo map(synstack(line('.'), col('.')), 'synIDattr(v:val, "name")')
 
 To use it…
 
-1. execute it once,
+1. put the line above in your `vimrc`, write it, quit Vim, and start Vim again,
 2. position the cursor on the piece of text you want to inspect,
 3. do `:Inspect<CR>`.
 
 You should see a list of highlight groups being printed in the command-line:
 
-    ['FooBar', 'BarBaz']
+    ['vimAugroup', 'vimAutoEventList', 'vimAutoEvent']
 
 Those are the highlight groups of syntax items under your cursor: one of them is the one you are going to override. In some cases, you might get an empty list:
 
@@ -83,33 +83,33 @@ which means that you should be targeting the `Normal` highlight group.
 
 #### Chrome items
 
-Chrome items can't be inspected interactively but they are all documented under `:help highlight-groups`. All you have to do is search for the one you want in that section.
+Chrome items can't be inspected interactively but they are all documented under `:help highlight-groups`. All you have to do is search for the one you want in that section. If you think you have found the right one, the next section tells you how to inspect a highlight group.
 
 
 #### Narrowing down
 
 From there you should further inspect any highlight group you may have found earlier with:
 
-    :hi FooBar
+    :hi NameOfHighlightGroup
 
 which might print a few different things:
 
-    FooBar    xxx cleared                             " case 1: this highlight group has no style attribute and no link
-    FooBar    xxx term=bold ctermfg=14 guifg=#ffdf00  " case 2: this highlight group is defined explicitly
-    FooBar    xxx links to BazQuux                    " case 3: this highlight group is linked to another one
+    vimAugroup      xxx cleared                             " case 1: this highlight group has no style attribute and no link
+    vimAutoEvent    xxx links to Type                       " case 2: this highlight group is linked to another one
+    Type            xxx term=bold ctermfg=14 guifg=#ffdf00  " case 3: this highlight group is defined explicitly
 
-Syntax-level highlight groups are expected to be linked to a small number of generic highlight groups so it is rare to see the second case on first try, but the two first ones are pretty common. What to do next depends on the current case:
+Syntax-level highlight groups are expected to be linked to a small number of generic highlight groups so it is rare to see the 3rd case on first try, but the 1st and second cases are pretty common. What to do next depends on the current case:
 
 - Case 1, write down the name somewhere for the second step of the process.
-- Case 2, write down the name somewhere for the second step of the process.
-- Case 3, repeat the process with `BazQuux`, and again until you get to either case 1 or case 2.
+- Case 2, repeat the process with `BazQuux`, and again until you get to either case 1 or case 3.
+- Case 3, write down the name somewhere for the second step of the process.
 
 At that point, you should have identified the desired highlight group.
 
 
 ### Overriding highlight groups
 
-Now that we have identified the highlight group we want to override it is time to figure out how to apply that override at runtime.
+Now that you have identified the highlight group you want to override it is time to figure out how to apply that override at runtime.
 
 Two principles first:
 
@@ -118,37 +118,44 @@ Two principles first:
 
 Satisfying the first principle is easy enough, you put your own `highlight` commands after the `colorscheme` command in your `vimrc`:
 
-    colorscheme something
-    hi BazQuux ctermbg=yellow
-    hi FrupZlad ctermbg=green
+    colorscheme desert
+    " I like green statements
+    hi Statement guifg=#5FD75F ctermfg=green
+    " I like transparent background for terminals
+    hi Normal ctermbg=NONE
+    " I like italic comments
+    hi Comment cterm=italic gui=italic
 
-But what if you do `:colorscheme somethingelse` to try a new colorscheme, and go back with `:colorscheme something`? Well, your override is lost. To satisfy the second principle, you can use a neat feature: when Vim sources a colorscheme, it emits the `ColorScheme` event with the name of the new colorscheme as value. From there, it is easy to craft an autocommand that will apply the override every time the colorscheme is sourced:
+But what if you try a new colorscheme, and go back with `:colorscheme desert`? Well, your override is lost. To satisfy the second principle, you can use a neat feature: when Vim sources a colorscheme, it emits the `ColorScheme` event with the name of the new colorscheme as value. From there, it is easy to craft an autocommand that will apply the override every time the colorscheme is sourced:
 
-    augroup my_style
+    augroup desert_override
         autocmd!
-        autocmd ColorScheme something hi BazQuux ctermbg=yellow
-                                  \ | hi FrupZlad ctermbg=green
+        autocmd ColorScheme desert hi Statement guifg=#5FD75F ctermfg=green
+        autocmd ColorScheme desert hi Normal ctermbg=NONE
+        autocmd ColorScheme desert hi Comment cterm=italic gui=italic
     augroup END
 
 Of course, this has to be put *before* any `colorscheme` line to take effect:
 
-    augroup my_style
+    augroup desert_override
         autocmd!
-        autocmd ColorScheme something hi BazQuux ctermbg=yellow
-                                  \ | hi FrupZlad ctermbg=green
+        autocmd ColorScheme desert hi Statement guifg=#5FD75F ctermfg=green
+        autocmd ColorScheme desert hi Normal ctermbg=NONE
+        autocmd ColorScheme desert hi Comment cterm=italic gui=italic
     augroup END
-    colorscheme something
+    colorscheme desert
 
 And you can even use a wildcard to have your style override *every* colorscheme:
 
-    augroup my_style
+    augroup highlight_override
         autocmd!
-        autocmd ColorScheme * hi BazQuux ctermbg=yellow
-                          \ | hi FrupZlad ctermbg=green
+        autocmd ColorScheme * hi Statement guifg=#5FD75F ctermfg=green
+        autocmd ColorScheme * hi Normal ctermbg=NONE
+        autocmd ColorScheme * hi Comment cterm=italic gui=italic
     augroup END
-    colorscheme something
+    colorscheme desert
 
 
 ## Reference
 
-For all things concerning autocommands, see the aptly named `:help autocommands`. For all things concerning syntax highlighting, see `:help syntax`.
+For all things concerning autocommands, see `:help autocommands`. For all things concerning syntax highlighting, see `:help syntax`.
