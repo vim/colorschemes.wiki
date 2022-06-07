@@ -1,5 +1,3 @@
-WIP WIP WIP WIP WIP
-
 ## TL;DR
 
 To override some of the colors of an existing colorscheme, for example `desert`, put the following into your `vimrc`:
