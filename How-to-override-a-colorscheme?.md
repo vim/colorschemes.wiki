@@ -157,3 +157,5 @@ And you can even use a wildcard to have your style override *every* colorscheme:
 ## Reference
 
 For all things concerning autocommands, see `:help autocommands`. For all things concerning syntax highlighting, see `:help syntax`.
+
+You can see all the groups currently active with the following command: `:runtime syntax/hitest.vim`, see `:help hitest.vim`.
