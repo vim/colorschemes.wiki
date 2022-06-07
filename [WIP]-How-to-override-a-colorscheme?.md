@@ -1,5 +1,25 @@
 WIP WIP WIP WIP WIP
 
+## TLDR
+
+To override some of the colors of the existing colorscheme, for example `desert`, put this into your `vimrc`:
+
+```
+augroup desert_override
+    au!
+    " I like green statements
+    au Colorscheme desert hi Statement guifg=#5FD75F ctermfg=green
+    " I like transparent background for terminals
+    au Colorscheme desert hi Normal ctermbg=NONE
+    " I like italic comments
+    au Colorscheme desert hi Comment cterm=italic gui=italic
+    " etc ...
+augroup END
+
+colorscheme desert
+```
+
+
 ## Highlighting
 
 Vim's screen is entirely made of text. Some of that text constitutes the chrome of the editor and the rest is dedicated to the syntax highlighting of the files edited in the editor.
