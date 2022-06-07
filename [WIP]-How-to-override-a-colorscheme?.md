@@ -28,7 +28,7 @@ In order to style all those items, Vim uses something called "highlight groups",
 
 The job of a highlight group is to determine how a given item will look in a given environment. In the somewhat maximalist example below:
 
-    higlight Visual guifg=#87afd7 guibg=#262626 gui=reverse ctermfg=110 ctermbg=235 cterm=reverse term=reverse
+    highlight Visual guifg=#87afd7 guibg=#262626 gui=reverse ctermfg=110 ctermbg=235 cterm=reverse term=reverse
 
 - `Visual` is the name of the highlight group,
 - `guifg` is the foreground color in GUI Vim,
@@ -41,19 +41,22 @@ The job of a highlight group is to determine how a given item will look in a giv
 
 But highlight groups don't have to be so extensive. The following line would be just as valid, if less portable:
 
-    higlight Visual gui=reverse
+    highlight Visual gui=reverse
 
 And, sometimes, all you want is for a given highlight group to look like another:
 
     highlight link Terminal Normal
 
+
 ## My editor, my style
 
 Whether your favorite colorscheme came with Vim or not, you might find yourself in a situation where you would like to alter the style of some highlight groups… but without going through the trouble of editing the original colorscheme or creating your own. This is a two-steps process: identify the highlight groups you want to override, then override them.
 
+
 ### Identifying highlight groups
 
 As mentioned above, highlight groups can be applied to Vim's chrome or to syntax items, but, as they are handled by two separate mechanisms, we can't inspect them the same way. We  will deal with syntax items first, and then with chrome items.
+
 
 #### Syntax items
 
@@ -77,9 +80,11 @@ Those are the highlight groups of syntax items under your cursor: one of them is
 
 which means that you should be targeting the `Normal` highlight group.
 
+
 #### Chrome items
 
 Chrome items can't be inspected interactively but they are all documented under `:help highlight-groups`. All you have to do is search for the one you want in that section.
+
 
 #### Narrowing down
 
@@ -100,6 +105,7 @@ Syntax-level highlight groups are expected to be linked to a small number of gen
 - Case 3, repeat the process with `BazQuux`, and again until you get to either case 1 or case 2.
 
 At that point, you should have identified the desired highlight group.
+
 
 ### Overriding highlight groups
 
@@ -141,6 +147,7 @@ And you can even use a wildcard to have your style override *every* colorscheme:
                           \ | hi FrupZlad ctermbg=green
     augroup END
     colorscheme something
+
 
 ## Reference
 
