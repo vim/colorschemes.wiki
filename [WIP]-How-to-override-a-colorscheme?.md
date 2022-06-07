@@ -90,7 +90,7 @@ Two principles first:
 - the override has to be applied *after* the colorscheme is sourced,
 - the override has to be applied *every time* the colorscheme is sourced.
 
-Satisfying the first principle is easy enough, you put your own `highlight` commands after the `colorscheme` command in your `vimrc:
+Satisfying the first principle is easy enough, you put your own `highlight` commands after the `colorscheme` command in your `vimrc`:
 
     colorscheme something
     hi BazQuux ctermbg=yellow
