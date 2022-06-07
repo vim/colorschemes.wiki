@@ -2,7 +2,7 @@ WIP WIP WIP WIP WIP
 
 ## TLDR
 
-To override some of the colors of the existing colorscheme, for example `desert`, put this into your `vimrc`:
+To override some of the colors of the existing colorscheme, for example `desert`, put the following into your `vimrc`:
 
 ```
 augroup desert_override
