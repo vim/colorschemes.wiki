@@ -13,14 +13,13 @@ augroup desert_override
     autocmd ColorScheme desert hi Comment cterm=italic gui=italic
     " etc ...
 augroup END
-
 colorscheme desert
 ```
 
 
 ## Highlighting
 
-Vim's screen is entirely made of text. Some of that text constitutes the chrome of the editor and the rest is dedicated to the syntax highlighting of the files edited in the editor.
+Vim's screen is entirely made of text. Some of that text constitutes the chrome of the editor and the rest is dedicated to displaying the syntax highlighted content of files edited in the editor.
 
 In order to style all those items, Vim uses something called "highlight groups", kind of like tags applied to some specific pieces of text. The whole mechanism is made of two parts: the part responsible for applying specific highlight groups to specific pieces of text and the part responsible for determining how those highlight groups look. The latter is the part we are focusing on in this guide.
 
@@ -31,11 +30,13 @@ The job of a highlight group is to determine how a given item will look in a giv
 - `Visual` is the name of the highlight group,
 - `guifg` is the foreground color in GUI Vim,
 - `guibg` is the background color in GUI Vim,
-- `gui` is the typographic attributes in GUI Vim,
+- `gui` is a comma-separated list of typographic attributes in GUI Vim,
 - `ctermfg` is the foreground color in color terminals,
 - `ctermbg` is the background color in color terminals,
 - `cterm` is the typographic attributes in color terminals,
 - `term` is the typographic attributes in monochrome terminals.
+
+See `:help highlight-gui`, `:help highlight-ctermfg`, and `:help highlight-term`.
 
 But highlight groups don't have to be so extensive. The following line would be just as valid, if less portable:
 
@@ -44,6 +45,10 @@ But highlight groups don't have to be so extensive. The following line would be 
 And, sometimes, all you want is for a given highlight group to look like another:
 
     highlight link Terminal Normal
+
+See `:help :highlight-link`.
+
+Colorschemes like `desert`, distributed with Vim, or `lucius`, [available as a third-party plugin](https://github.com/jonathanfilip/vim-lucius) are essentially a way to put together a bunch of `highlight` commands like the ones above into a convenient package. If you want to override some highlight groups, you will have to write your own `highlight` commands.
 
 
 ## My editor, my style
@@ -64,7 +69,7 @@ Vim provides a bunch of functions that can be used to identify highlight groups 
 
 To use it…
 
-1. put the line above in your `vimrc`, write it, quit Vim, and start Vim again,
+1. put the line above in your `vimrc`, write the file and quit Vim with `:wq`, and start Vim again,
 2. position the cursor on the piece of text you want to inspect,
 3. do `:Inspect<CR>`.
 
@@ -72,11 +77,13 @@ You should see a list of highlight groups being printed in the command-line:
 
     ['vimAugroup', 'vimAutoEventList', 'vimAutoEvent']
 
-Those are the highlight groups of syntax items under your cursor: one of them is the one you are going to override. In some cases, you might get an empty list:
+As mentioned above, highlight groups can be, and usually are, linked to other highlight groups. This helps keep colorschemes manageable by reducing the amount of highlight groups to style explicitly while also creating a bit of indirection. In the example above, you could choose to override `vimAutoEvent` but that would only work for the `vim` syntax and you would have to engage in a gigantic game of whack-a-mole to override other highlight groups with similar semantics. Follow along to find out how to narrow down your search.
+
+In some cases, you might get an empty list:
 
     []
 
-which means that you should be targeting the `Normal` highlight group.
+which means that there is no highlight group applied to the character under the cursor. Vim falls back to the `Normal` highlight group in those cases so you should be targeting `Normal`.
 
 
 #### Chrome items
@@ -84,9 +91,9 @@ which means that you should be targeting the `Normal` highlight group.
 Chrome items can't be inspected interactively but they are all documented under `:help highlight-groups`. All you have to do is search for the one you want in that section. If you think you have found the right one, the next section tells you how to inspect a highlight group.
 
 
-#### Narrowing down
+#### Finding the one
 
-From there you should further inspect any highlight group you may have found earlier with:
+You should further inspect any highlight group you may have found earlier with:
 
     :hi NameOfHighlightGroup
 
