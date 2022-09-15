@@ -4,7 +4,7 @@
 
 ## Typography
 
-- Typographic attributes are defined with `term=` for `&t_Co == 0` and `cterm=` for `&t_Co >= 2`.
+- Typographic attributes are defined with the attributes `term=` for `&t_Co == 0` and `cterm=` for `&t_Co >= 2`.
 - `bold`, `reverse` and `underline` are widely supported so they can be used relatively safely.
 - `undercurl` and `strikethrough` are not widely supported so they shouldn't be a structural part of the colorscheme.
 - `italic` is theoretically widely supported but Vim can't currently detect its support in a cross-platform way so it must be used with caution.
@@ -26,8 +26,8 @@
 
 - Default value for `xterm`, `xterm-color`, `ansi`, `dtterm`, `nsterm`, `rxvt`, `linux` $TERM. (WIP)
 - When using color names for `ctermbg`, only the "dark" variant is used: `ctermbg=red` and `ctermbg=darkred` both work like `ctermbg=darkred`.
-- When using color indices for `ctermbg`, the color index is used as expected.
-- Color indices above 15 are honored within the constraints of the terminal emulator: `ctermfg=211` *may* work if the terminal emulator supports 256 colors. It makes more sense to target 8c explicitly than mix indices and hope for the best.
+- When using color indices for `ctermbg`, indices above 7 are ignored.
+- Color indices above 15 *may* be honored within the constraints of the terminal emulator: `ctermfg=211` *may* work if the terminal emulator supports 256 colors. It makes more sense to target 8c explicitly than to mix indices and hope for the best.
 
 # `&t_Co == 16`
 
