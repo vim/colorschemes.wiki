@@ -29,6 +29,7 @@ The features below are widely supported so they are considered *reliable*:
 - `#RRGGBB` values for `guifg`, `guibg`, and `guisp` in a GUI context,
 - colors in the 16-255 range in a 256 colors context,
 - `underline` and `reverse` in any context,
+- `bold` and `italic` in a GUI context,
 - more?
 
 The features below can technically be expected to work in many contexts but no guarantee can be made about the end result so they are considered *unreliable*:
@@ -39,7 +40,7 @@ The features below can technically be expected to work in many contexts but no g
 
 Support for the features below is spotty at best so they are considered *highly unreliable*:
 
-- `italic`, `strikethrough`, `undercurl` in any context,
+- `strikethrough` and `undercurl` in any context,
 - any value for `guisp` in a "true colors" context,
 - more?
 
