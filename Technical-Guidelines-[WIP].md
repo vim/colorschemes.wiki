@@ -27,15 +27,16 @@ For another example, `:help highlight-ctermul` is poorly supported across the bo
 The features below are widely supported so they are considered *reliable*: 
 
 - `#RRGGBB` values for `guifg`, `guibg`, and `guisp` in a GUI context,
-- colors in the 16-255 range in a 256 colors context,
+- values in the 16-255 range for `ctermfg` and `ctermbg` in a 256 colors context,
 - `underline` and `reverse` in any context,
 - `bold` and `italic` in a GUI context,
 - more?
 
 The features below can technically be expected to work in many contexts but no guarantee can be made about the end result so they are considered *unreliable*:
 
-- colors in the 0-15 range in any non-GUI context,
+- values in the 0-15 range for `ctermfg` and `ctermbg` in any non-GUI context,
 - `bold` in any non-GUI context,
+- `termguicolors`,
 - more?
 
 Support for the features below is spotty at best so they are considered *highly unreliable*:
