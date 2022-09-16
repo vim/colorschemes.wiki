@@ -45,6 +45,8 @@ Support for the features below is spotty at best so they are considered *highly 
 - any value for `guisp` in a "true colors" context,
 - more?
 
+Support for color names in a 8-16 colors context is a special case. On one hand, it works reliably across terminal emulators and it is more compatible than numerical values. On the other hand, the terminal emulator's palette is a moving target: different terminal emulators have a different default palette and it is user-customizable anyway. So there is no way to guarantee that `darkblue` will consistently correspond to a specific blue… or that it will be some kind of blue to begin with.
+
 ### *Must* degrade gracefully
 
 If you decide to use one of the unreliable or highly unreliable features listed above, make sure it doesn't affect the usability of the color scheme when it is not available.
