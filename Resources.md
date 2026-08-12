@@ -28,5 +28,4 @@
 
 ## Colorscheme galleries
 
-* [Vim Colors](https://vimcolors.com/)
-* [colorswat.ch](http://colorswat.ch/vim/)
+Removed for spam reasons
